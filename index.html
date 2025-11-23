@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Course Explorer</title>
+  <link rel="stylesheet" href="Gebura.css">
+
+</head>
+<body>
+  <header>
+        <h1>Course Explorer</h1>
+  </header>
+  <p>Load Courses (JSON)</p>
+    <!-- File Upload -->
+  <div class="upload-section">
+        <input type="file" id="fileInput" accept=".json">
+        <div id="uploadStatus" class="status-message"></div>
+  </div>
+	
+	    <!-- Filters -->
+  <section id="controls" style="display:none;">
+	    <!-- Filters -->
+<div class="form-row">
+  <div class="form-group">
+    <label for="dropdown1">Department:</label>
+    <select id="dropdown1">
+      <option>All</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label for="dropdown2">Level:</label>
+    <select id="dropdown2">
+      <option>All</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label for="dropdown3">Credits:</label>
+    <select id="dropdown3">
+      <option>All</option>
+    </select>
+  </div>
+    <div class="form-group">
+    <label for="dropdown4">Instructor:</label>
+    <select id="dropdown4">
+      <option>All</option>
+    </select>
+  </div>
+    </div>
+    <div class="form-group">
+    <label for="dropdown4">Sort By:</label>
+    <select id="dropdown5">
+      <option>None</option>
+    </select>
+  </div>
+</div>
+
+    <div class="container">
+        <div class="courses-column">
+            <h3 class="column-header">Course IDs</h3>
+            <div class="course-list" id="courseList">
+                <div class="no-selection">Please upload a JSON file to view courses</div>
+            </div>
+        </div>
+        
+        <div class="details-column">
+            <h3 class="column-header">Course Details</h3>
+            <div class="course-details" id="courseDetails">
+                <div class="no-selection">Select a course to view details</div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="Binah.js"></script>
+
+</body>
+</html>
